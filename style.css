@@ -1,0 +1,15 @@
+
+    body { font-family: 'Poppins', sans-serif; }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=1600') center/cover no-repeat;
+      color: white;
+      padding: 150px 20px;
+      text-align: center;
+    }
+    .hero h1 { font-size: 3rem; font-weight: 700; }
+    .product-card img {
+      border-radius: 10px;
+      transition: transform .3s;
+    }
+    .product-card img:hover { transform: scale(1.05); }
+    footer { background:#111; color:#aaa; text-align:center; padding:20px; }
